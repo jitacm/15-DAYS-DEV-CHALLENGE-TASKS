@@ -11,3 +11,4 @@ Add one line at the bottom. Replace the display name, GitHub username and favour
 ## Contributor list
 
 - [Ashutosh Lonkar](https://github.com/Ashutosh846) | C++
+-[Abhijeet Zingare](https://github.com/Abhijeet-2005) | Python
