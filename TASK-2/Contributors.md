@@ -1,3 +1,7 @@
+cat TASK-2/Contributors.md
+nano TASK-2/Contributors.md
+- [Sneha Jamba](https://github.com/jambasneha14-cyber) | C++
+0
 # Our contributors
 
 JIT ACM · 15 Days Dev Challenge 2026
