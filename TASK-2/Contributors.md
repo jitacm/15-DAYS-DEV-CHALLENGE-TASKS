@@ -6,8 +6,6 @@ Add one line at the bottom. Replace the display name, GitHub username and favour
 
 ```markdown
 - [Your Name](https://github.com/your-username) | Python
--[Ashutosh Lonkar] (https://github.com/Ashutosh846) | Python
-- [Sarvesh Gotmare]( https://github.com/sarveshgotmare09-cmyk) | Python
 ```
 
 ## Contributor list
